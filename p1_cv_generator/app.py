@@ -8,6 +8,8 @@ from evaluator import evaluate_cv
 from formatter import format_cv
 from exporter import export_docx, export_pdf
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 last_cv_data = {}

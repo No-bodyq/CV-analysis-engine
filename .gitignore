@@ -1,5 +1,4 @@
 # Environment
-.env
 .venv/
 
 # Python cache
@@ -23,3 +22,9 @@ test.py
 # IDE
 .idea/
 *.iml
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
